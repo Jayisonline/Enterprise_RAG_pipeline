@@ -50,10 +50,7 @@ from langchain_core.indexing import index
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 # SQLRecordManager lives in `langchain` (<1.0) or `langchain_classic` (>=1.0).
-try:
-    from langchain.indexes import SQLRecordManager
-except ImportError:  # pragma: no cover
-    from langchain_classic.indexes import SQLRecordManager
+from langchain_classic.indexes import SQLRecordManager
 
 logger = logging.getLogger("ingest")
 
