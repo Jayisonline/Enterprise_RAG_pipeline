@@ -1,0 +1,10 @@
+-r requirements.txt
+rank_bm25>=0.2.2               # hybrid (sparse) search
+sentence-transformers>=3.0     # cross-encoder reranking (--rerank) + local embeddings
+python-dotenv>=1.0             # loads API keys from a .env file
+
+# LLM providers - install only the ones you use
+langchain-google-genai>=2.0    # --provider gemini  (free tier)
+langchain-groq>=0.2            # --provider groq    (free tier)
+langchain-ollama>=0.2          # --provider ollama  (local, no key)
+# langchain-openai is already in requirements.txt (openai + openrouter)

@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+
+chroma_db/
+record_manager.sqlite
+
+data/
+uploads/
+.DS_Store
